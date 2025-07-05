@@ -1,1 +1,1 @@
-# Red-Hat
+# Red Hat Enterprise Linux (RHEL) 
