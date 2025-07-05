@@ -8,11 +8,13 @@ This project provides Bash automation scripts to configure an NFS server and an 
 - ✅ Secure and customizable
 - ✅ Tested on RHEL/CentOS/Rocky Linux
 
-## 📡 Network Architecture
-[ NFS Server ]                      [ AutoFS Client ]
-  /shared/autofs01  <==== NFS ===>  /shared/autofs01
-       │                                  │
-    User: autofs01                  Auto-mounted by access
+### 📡 Network Architecture
+
+    [ NFS Server ]                        [ AutoFS Client ]
+    /shared/autofs01   <==== NFS ===>    /shared/autofs01
+         │                                      │
+     User: autofs01                    Auto-mounted on access
+
 
 ## ⚙️ Setup Instructions
 
@@ -56,7 +58,7 @@ sudo ./nfs_client_setup.sh
 - Connectivity: Ensure NFS server is reachable from the client
 
 ## 📂 Directory Tree
-- NFS Server Setup
+ NFS Server Setup
 - ├── README.md
 - ├── nfs_server_setup.sh
 - └── autofs_client_setup.sh
