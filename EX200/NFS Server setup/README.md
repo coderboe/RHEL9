@@ -75,5 +75,3 @@ pwd    # should be /shared/autofs01
 - Ensure proper permissions and access controls are in place.
 - Test the setup thoroughly before deploying in a production environment.
 
-## 📝 License
-MIT License. See LICENSE file.
