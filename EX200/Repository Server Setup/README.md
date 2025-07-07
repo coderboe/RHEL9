@@ -103,7 +103,7 @@ enabled = 1
 ```
 **Save and exit:** :wq!
 
-### 🖥️ 11. Configure /etc/hosts on Clients
+### 🖥️ 11. Configure /etc/hosts on Server or Clients
 ```bash
 # vim /etc/hosts
 ```
