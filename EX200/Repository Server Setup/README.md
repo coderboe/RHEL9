@@ -112,5 +112,6 @@ enabled = 1
 ::1         localhost localhost.localdomain localhost6 localhost6.localdomain6
 
 192.168.0.200   content.examlab.com   server
+192.168.0.11    node1.examlab.com     node1
 ```
 **Save and exit:** :wq!
