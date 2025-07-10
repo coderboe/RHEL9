@@ -51,7 +51,7 @@ sudo ./nfs_client_setup.sh
 | autofs01 | autofs01 | `/shared/autofs01` |
 
 ## 🛡️ Requirements
-- Operating System: RHEL / CentOS / Rocky Linux 8/9
+- Operating System: RHEL / CentOS / Rocky Linux ==> (Version 8 or )
 
 - Privileges: Must be run as root
 
